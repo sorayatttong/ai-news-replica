@@ -1,0 +1,13 @@
+# Only publish the portable pipeline. Local inputs, reports, keys and caches stay here.
+/*
+!/.gitignore
+!/ai_news.py
+!/sources.json
+!/backfill_keywords.json
+!/requirements.txt
+!/README.md
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/weekly.yml

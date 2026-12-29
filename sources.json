@@ -1,0 +1,27 @@
+{
+  "_comment": "AI 动态抓取源配置。enabled=false 的为占位源：微信公众号需自建/已购 Wechat2RSS 服务后把 base_url 填进 url。",
+  "window_hours_daily": 24,
+  "window_days_weekly": 7,
+  "sources": [
+    {"name": "IT之家", "url": "https://www.ithome.com/rss/", "lang": "zh", "focus": "AI/硬件/消费电子", "enabled": true},
+    {"name": "爱范儿", "url": "https://www.ifanr.com/feed", "lang": "zh", "focus": "AI/产品/数码", "enabled": true},
+    {"name": "量子位", "url": "https://www.qbitai.com/feed", "lang": "zh", "focus": "AI 行业深度", "enabled": true},
+    {"name": "36氪", "url": "https://36kr.com/feed", "lang": "zh", "focus": "AI/商业/融资", "enabled": true},
+    {"name": "36氪快讯", "url": "https://www.36kr.com/feed-newsflash", "lang": "zh", "focus": "快讯", "enabled": true},
+    {"name": "华尔街见闻", "url": "https://dedicated.wallstreetcn.com/rss.xml", "lang": "zh", "focus": "AI 商业/资本", "enabled": true},
+    {"name": "InfoQ中文", "url": "https://www.infoq.cn/feed", "lang": "zh", "focus": "AI 工程/技术", "enabled": true},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/", "lang": "en", "focus": "AI/创业/融资", "enabled": true},
+    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "lang": "en", "focus": "AI/硬件", "enabled": true},
+    {"name": "The Decoder", "url": "https://the-decoder.com/feed/", "lang": "en", "focus": "AI 模型/研究", "enabled": true},
+    {"name": "Techmeme", "url": "https://www.techmeme.com/feed.xml", "lang": "en", "focus": "科技聚合", "enabled": true},
+    {"name": "Product Hunt", "url": "https://www.producthunt.com/feed", "lang": "en", "focus": "新产品发布", "enabled": true},
+    {"name": "GameDev Reports", "url": "https://gamedevreports.substack.com/feed", "lang": "en", "focus": "游戏/内容产业", "enabled": true},
+    {"name": "SemiVision", "url": "https://tspasemiconductor.substack.com/feed", "lang": "en", "focus": "半导体/AI 硬件", "enabled": true},
+    {"name": "Interconnects", "url": "https://www.interconnects.ai/feed", "lang": "en", "focus": "AI 行业观点", "enabled": true},
+
+    {"name": "微信公众号-Wechat2RSS-示例1", "url": "https://YOUR_WECHAT2RSS_HOST/feed/xxxxxxxx.xml", "lang": "zh", "focus": "公众号（如 DataEye短剧观察/骨朵网络影视 等 70 个号）", "enabled": false,
+     "note": "原系统的 70 个公众号通过 Wechat2RSS 同步。接入方法：把自建 Wechat2RSS 的 feed 地址（或批量 OPML）逐条填入，enabled 改 true。"},
+    {"name": "即刻-产品/AI 圈", "url": "https://m.okjike.com/", "lang": "zh", "focus": "社区动态", "enabled": false,
+     "note": "即刻移动页不是 RSS，需要自建 RSSHub 路由（如 /jike/user/:id）后填入。"}
+  ]
+}
