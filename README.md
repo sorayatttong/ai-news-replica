@@ -18,4 +18,4 @@ python3 ai_news.py fetch --days 7
 python3 ai_news.py --help
 ```
 
-周报位于 `outputs/weekly/`。关键词匹配标题和摘要，中文词表含「手机」，英文忽略大小写，AI 按整词匹配。不给 `--keywords` 则直接让模型初筛。滚动 RSS 可能只覆盖最近几日；历史重跑可指定 `--raw-snapshot`、`--week-start` 和 `--week-end`，已过期的报道需要另行取得历史快照。
+周报位于 `outputs/weekly/`。标题或摘要命中词表中任一关键词即可进入候选；英文忽略大小写，AI 按整词匹配。不给 `--keywords` 则直接让模型初筛。滚动 RSS 可能只覆盖最近几日；历史重跑可指定 `--raw-snapshot`、`--week-start` 和 `--week-end`，已过期的报道需要另行取得历史快照。
